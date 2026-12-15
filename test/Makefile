@@ -6,7 +6,27 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = project.v
+
+PROJECT_SOURCES := \
+	project.v \
+	top_pipelined.sv \
+	qqspi.v \
+	alu.sv \
+	branch_prediction_fsm.sv \
+	cache.sv \
+	control.sv \
+	hazard_unit.sv \
+	multiply.sv \
+	mux.sv \
+	mux2.sv \
+	pc.sv \
+	pipereg_fetch_decode.sv \
+	pipereg_decode_execute.sv \
+	pipereg_execute_mem.sv \
+	pipereg_mem_wb.sv \
+	regfile.sv \
+	sign_extend.sv \
+	writeback.sv
 
 ifneq ($(GATES),yes)
 
@@ -40,6 +60,8 @@ COMPILE_ARGS 		+= -I$(SRC_DIR)
 
 # Include the testbench sources:
 VERILOG_SOURCES += $(PWD)/tb.v
+VERILOG_SOURCES += $(PWD)/spiflash.v
+VERILOG_SOURCES += $(PWD)/psram.v
 TOPLEVEL = tb
 
 # List test modules to run, separated by commas and without the .py suffix:

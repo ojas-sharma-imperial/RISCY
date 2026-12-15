@@ -18,6 +18,25 @@ project:
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
     - "project.v"
+    - "top_pipelined.sv"
+    - "qqspi.v"
+    - "alu.sv"
+    - "branch_prediction_fsm.sv"
+    - "cache.sv"
+    - "control.sv"
+    - "hazard_unit.sv"
+    - "multiply.sv"
+    - "mux.sv"
+    - "mux2.sv"
+    - "pc.sv"
+    - "pipereg_fetch_decode.sv"
+    - "pipereg_decode_execute.sv"
+    - "pipereg_execute_mem.sv"
+    - "pipereg_mem_wb.sv"
+    - "regfile.sv"
+    - "sign_extend.sv"
+    - "top_pipelined.sv"
+    - "writeback.sv"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
